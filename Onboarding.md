@@ -1,6 +1,6 @@
 # Prerequisites
 * [Google Cloud SDK ](https://cloud.google.com/sdk/install)
-** Google App Engine cmd: `gcloud components install app-engine-java`
+* Google App Engine cmd: `gcloud components install app-engine-java`
 * [Maven](http://maven.apache.org/index.html)
 * [STS](https://spring.io/tools/sts/all)
 
